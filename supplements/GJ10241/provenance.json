@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-25",
+  "repo": "https://github.com/wenyaolinxi/Nearby-Stars",
+  "base_commit": "b84b82da8067428470be0fec269944b30fce4732",
+  "status": "proposed observation supplement only",
+  "tic": 10863087,
+  "CNS5": {
+    "cns5_id": "445",
+    "gj_id": "10241",
+    "component_id": "--",
+    "n_components": "1",
+    "gaia_dr3_id": "2479453696216295296",
+    "hip_id": "",
+    "ra": "25.938336565497654",
+    "dec": "-6.044620735641335",
+    "epoch": "2016.0",
+    "parallax": "46.725054939302986",
+    "parallax_error": "0.15256955",
+    "pmra": "51.90622024329655",
+    "pmdec": "-26.72711926015215"
+  },
+  "Gaia_DR3": {
+    "source_id": "2479453696216295296",
+    "ra": "25.938336565497654",
+    "dec": "-6.044620735641335",
+    "parallax": "46.70461093930299",
+    "parallax_error": "0.043187723",
+    "phot_g_mean_mag": "11.660093",
+    "ruwe": "1.6315837",
+    "non_single_star": "0",
+    "phot_variable_flag": "NOT_AVAILABLE"
+  },
+  "CNS5_query": "SELECT * FROM cns5update.main WHERE cns5_id=445",
+  "Gaia_query": "SELECT * FROM gaiadr3.gaia_source WHERE source_id=2479453696216295296",
+  "MAST_TIC_query": "Mast.Catalogs.Filtered.Tic ID 10863087",
+  "links": [
+    "https://dc.zah.uni-heidelberg.de/tableinfo/cns5update.main",
+    "https://gea.esac.esa.int/archive/",
+    "https://archive.stsci.edu/missions-and-data/tess"
+  ],
+  "photometry": "TESS SPOC PDCSAP_FLUX, QUALITY=0, two-minute samples",
+  "unchanged_fields": [
+    "confirmed planet count",
+    "multiplicity",
+    "components",
+    "CNS1",
+    "CNS2"
+  ]
+}

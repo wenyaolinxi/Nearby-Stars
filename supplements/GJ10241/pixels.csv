@@ -1,0 +1,3 @@
+﻿tic,sector,n_core,n_reference,difference_gauss_dx_px,difference_gauss_dy_px,distance_to_header_center_px,peak_diff_eps
+10863087,30,21,576,-0.1057,-0.0612,0.1221,937.65
+10863087,97,21,325,-0.0716,-0.1548,0.1706,1049.86
